@@ -2,12 +2,14 @@
 using namespace std;
 
 // Simple function definition
-void printN(int N) {
+int sumOfDigits(int N) {
 
-    if(N==0) return;
+    if(N==0) return 0;
 
-    printN(N-1);
-    cout<<N << endl;
+    int rc = sumOfDigits(N/10);
+
+   
+    return rc + (N%10);
     
    
 }
@@ -19,7 +21,7 @@ int main() {
     // Function call
     
     
-    printN(10);
+    cout<< sumOfDigits(4190);
     
 
 
