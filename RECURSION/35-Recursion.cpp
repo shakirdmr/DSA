@@ -41,6 +41,13 @@ void copyANDMerge(int *arr, int L, int R){
         mainArrayIndex++;
     }
 
+    // copy remaining elements of leftArr (if any)
+    while(index1 < n1)
+        arr[mainArrayIndex++] = leftArr[index1++];
+
+    // copy remaining elements of rightArr (if any)
+    while(index2 < n2)
+        arr[mainArrayIndex++] = rightArr[index2++];
 
 }
 
